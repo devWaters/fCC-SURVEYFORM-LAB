@@ -1,0 +1,76 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">Graduation Survey</h1>
+
+    <p id="description">Please let us know your worth</p>
+
+    <form id="survey-form">
+
+      <label id="name-label">Name.</label>
+      <input id="name" type="text" placeholder="What did they call you" required />
+        <br>
+      <label id="email-label">Email.</label>
+      <input id="email" type="email" placeholder="Where does your mail go" required />
+        <br>
+      <label id="number-label">Time.</label>
+      <input id="number" type="number" min="6" max="666" placeholder="How long did you last" />
+        <br>
+
+      <p>How did it happen?</p>
+      <select id="dropdown">
+        <option value="placeholder" selected disabled>I think it was...</option>
+        <option value="dream">It came to me in a dream</option>
+        <option value="doctor">The doctors told me</option>
+        <option value="pain">I couldn't take it anymore</option>
+        <option value="deserved">They found me</option>
+      </select>
+        
+        <br>
+
+      <p>What did it feel like?</p>
+      <input type="radio" name="radio" value="sweet" id="sweet" />
+      <label for="sweet">Sweet</label>
+      <input type="radio" name="radio" value="soft" id="soft" />
+      <label for="soft">Soft</label>
+      <input type="radio" name="radio" value="sour" id="sour" />
+      <label for="sour">Sour</label>
+      <input type="radio" name="radio" value="salty" id="salty" />
+      <label for="salty">Salty</label>
+      <input type="radio" name="radio" value="cold" id="cold" />
+      <label for="cold">Cold</label>
+
+        <br>
+
+      <p>What do they deserve? (The more the merrier)</p>
+      <input type="checkbox" name="checkbox" value="love" id="love" />
+      <label for="love">Pain</label>
+      <input type="checkbox" name="checkbox" value="warmth" id="warmth" />
+      <label for="warmth">Pain</label>
+      <input type="checkbox" name="checkbox" value="hatred" id="hatred" />
+      <label for="hatred">Pain</label>
+      <input type="checkbox" name="checkbox" value="time" id="time" />
+      <label for="time">Pain</label>
+      <input type="checkbox" name="checkbox" value="soul" id="soul" />
+      <label for="soul">Pain</label>
+
+      <br>
+
+      <p>Confess</p>
+      <textarea name="text" id="" placeholder="they should know your secrets" rows="6" cols="36"></textarea>
+
+    <br>
+      <input type="submit" id="submit" />
+    </form>
+  </body>
+</html>
+
+** end of index.html **
+
